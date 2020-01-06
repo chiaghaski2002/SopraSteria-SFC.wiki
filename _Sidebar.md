@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home]()
+[Home]()
 * [The Team]()
 * [Mergin Process]()
 * [Unmerging Process]()
