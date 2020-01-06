@@ -1,2 +1,4 @@
 Welcome to the SopraSteria-SFC wiki!!
-Scroll for more
+Skills for Care is an independent registered charity working with 21,500 adult social care employers in England to set the standards and qualifications to equip 1.5 million social care workers with the skills and knowledge needed to deliver high quality care to people who use services. For the financial year ended 31 March 2018, around 85% of revenue was received in the form of an annual work programme from the Department of Health and Social Care
+
+Skills for Care work with employers to gather data on the social care workforce through the National Minimum Data Set for Social Care (NMDS-SC) that provides robust evidence to analyse emerging issues for the social care sector. NMDS-SC and other research projects are designed to create a well trained workforce capable of meeting the challenges the social care sector faces. In August 2019, the NMDS-SC will be switched to an upgraded system known as the Adult Social Care Workforce Data Set (ASC-WDS). This online data collection system is the leading source of workforce data for the adult social care sector in England. 
