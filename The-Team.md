@@ -4,6 +4,9 @@ Dave
 Pet!
 [Pet](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Capturea.PNG)
 
+Reshabi
+![Resabhi](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captureana.PNG)
+
 Tik
 ![Tik](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Capturetik.PNG)
 
@@ -16,9 +19,10 @@ Manish
 Sophie
 ![Sophie](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captureso.PNG)
 
+Paul
+![Paul](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Capturep.PNG)
+
 Anurag
 ![Anur]( https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captureresresh.PNG)
 
-Reshabi
-![Resabhi](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captureana.PNG)
 
