@@ -1,7 +1,7 @@
 **Wiki**
 
-* *[Home]()
-* *[The Team]()
-* *[Mergin Process]()
-* *[Umerging Process]()
-* *[Hot Fix]()
+* [Home]()
+* [The Team]()
+* [Mergin Process]()
+* [Unmerging Process]()
+* [Hot Fix]()
