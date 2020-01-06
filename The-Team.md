@@ -6,6 +6,7 @@ Pet!
 
 Tik
 ![Tik](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Capturetik.PNG)
+
 Chi
 ![Chi](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captureb.PNG)
 
@@ -17,6 +18,9 @@ Anurag
 
 Sophie
 ![Sophie](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captureso.PNG)
+
+Paul
+
 
 Reshabi
 ![Resabhi](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captureana.PNG)
