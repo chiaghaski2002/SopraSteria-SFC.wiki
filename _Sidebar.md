@@ -2,6 +2,6 @@
 
 [Home]()
 * [The Team]()
-* [Mergin Process]()
+* [Merging Process]()
 * [Unmerging Process]()
 * [Hot Fix]()
