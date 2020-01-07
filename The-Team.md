@@ -1,7 +1,7 @@
 Dave
 ![Dave](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Captured.PNG)
 
-Pet!
+Pete
 ![Pet](https://github.com/chiaghaski2002/SopraSteria-SFC/blob/master/imges/Capturetik.PNG)
 
 Reshabi
